@@ -1,2 +1,13 @@
-# Deep-Q-Learning-Agent-Space-Invaders-
-Developed a Deep Q-Network (DQN) agent to master the Atari Space Invaders environment using OpenAI Gym and Keras-RL, utilizing a CNN architecture for high-dimensional state processing.
+# Deep Q-Learning Agent for Space Invaders 🎮
+
+## Description
+Engineered a Deep Q-Network (DQN) agent with a custom Convolutional Neural Network (CNN) backend to autonomously play Atari Space Invaders using the OpenAI Gym interface.
+
+## Tech Stack
+* Python 3.9
+* TensorFlow / Keras-RL2
+* OpenAI Gym (Atari)
+
+## Results
+* Trained for 1500 steps.
+* Achieved an average reward of [Insert Score] during testing.
